@@ -3,7 +3,7 @@ import java.util.Scanner;
 
 /**
  * Startpunkt des Programms: stellt alle Fragen nacheinander
- * und zählt die richtigen Antworten.
+ * und zählt die richtigen Antworten. 2
  */
 public class Main {
 
